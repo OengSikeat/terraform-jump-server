@@ -1,0 +1,9 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Secrets — never commit real tokens
+terraform.tfvars
+*.auto.tfvars
